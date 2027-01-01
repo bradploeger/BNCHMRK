@@ -8,7 +8,7 @@
 
 BNCHMRK turns a stock Android phone into a survey-style GNSS rover. It reads the raw satellite measurements from a Pixel 9, takes live corrections from a reference network, and computes its own position in pure Kotlin. No external antenna, no extra hardware.
 
-In a city, reflections off buildings cause most of the error. BNCHMRK fights them by making the satellites vote.
+Finding yourself by GPS in a city is like standing in a racquetball court with your eyes closed, trying to work out where you are by ear. Every wall throws back an echo, and every echo makes a sound seem farther away than it is. BNCHMRK fights the echoes by making the satellites vote.
 
 ## How it works
 
@@ -106,6 +106,10 @@ You need Android Studio, a phone that reports raw carrier phase (tested on a Pix
 **Keep your debug builds private.** Debug and q1test builds contain the credentials from `local.properties`.
 
 `Q1_TEST.md` gives the field procedure.
+
+## How I use AI
+
+I bring the questions, the ideas and the field tests. AI helps me work through the math, and write and check the code.
 
 ## Thanks
 
