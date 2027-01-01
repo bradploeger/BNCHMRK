@@ -1,8 +1,8 @@
 # BNCHMRK
 
-**Building, Navsat and Celestial Hybrid for Multipath-Resistant Kinematics**
+**Byzantine Navigation Consensus for High-accuracy Mobile Real-time Kinematics**
 
-*AKA Byzantine Navigation Consensus for High-accuracy Mobile Real-time Kinematics*
+*AKA Building, Navsat and Celestial Hybrid for Multipath-Resistant Kinematics*
 
 BNCHMRK turns a stock Android phone into a survey-style GNSS rover. It reads the raw satellite measurements from a Pixel 9, takes live corrections from a reference network, and computes its own position in pure Kotlin. No external antenna, no extra hardware.
 
