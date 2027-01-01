@@ -48,7 +48,7 @@ def run(d,steps,target):
     return res
 if __name__=='__main__':
     if len(sys.argv)>1:
-        d=sys.argv[1];L=[json.loads(l) for l in open(d+'/procedure.jsonl')];t={x['step']:x for x in L};run(d,[(k,t[k]['startedAtNanos'],t[k]['startedAtNanos']+int(t[k]['plannedSeconds']*1e9)) for k in('clear_1','over','clear_2')],('E',34,5))
+        d=sys.argv[1];L=[json.loads(l) for l in open(d+'/procedure.jsonl')];t={x['step']:x for x in L};run(d,[(k,t[k]['startedAtNanos'],t[k]['startedAtNanos']+int(t[k]['plannedSeconds']*1e9)) for k in('clear_1','over','clear_2')],(sys.argv[2][0],int(sys.argv[2][1:]),5) if len(sys.argv)>2 else ('E',34,5))
     else:
         for d,a,b in(('q1test/20261231-214620','S1','S5'),('q1test-2/20261231-235132','S1','S3'),('q1test-2/20270101-000139','S2','S5')):
             S={s['name']:s for s in map(json.loads,open(UP+d+'/stations.jsonl'))};run(UP+d,[(d[-6:],S[a]['startedAtNanos'],S[b]['endedAtNanos'])],('G',20,5))
