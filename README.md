@@ -69,6 +69,10 @@ You need Android Studio, a phone that reports raw carrier phase (tested on a Pix
 
 `Q1_TEST.md` gives the field procedure.
 
+## Thanks
+
+Thank you to the CORS/NTRIP team at NYSNet, the New York State DOT's reference network. Their corrections help make all of this possible, and they have been remarkably helpful to one crazy software developer.
+
 ## Names and affiliation
 
 BNCHMRK is an independent project. NYSDOT does not run, sponsor or endorse it. The code still uses the package name `com.example.nysnetrover`, from before the project had a name.
