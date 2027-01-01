@@ -66,3 +66,7 @@ python3 who_fixed.py ../2027-01-01-1438-q1
 - I wrote my predictions in a chat with Claude, Anthropic's AI, which also wrote the analysis scripts. No independent party stamped the time.
 
 NYSNet, the New York State DOT network, supplied the corrections. It neither runs nor endorses this project.
+
+## Predictions
+
+`predictions/` holds what I expected before each run, posted before I went out. The first one covers the evening of January 1, 2027.
