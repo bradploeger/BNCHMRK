@@ -45,9 +45,45 @@ This is an experiment. Do not use it for legal surveys, construction or navigati
 
 The goal is to let all three check one another.
 
+## Get real-time corrections
+
+BNCHMRK needs a live correction stream, sent over the internet by a protocol called NTRIP. A network of fixed receivers works out the errors in the satellite signals, and the stream passes them to your phone.
+
+### In New York: NYSNet
+
+1. Go to the [NYSNet account page](https://cors.dot.ny.gov/SBC/Account/Index) and choose **Create account**.
+2. Pick two logins: one for the website and one for NTRIP. BNCHMRK uses the **NTRIP** login. Choose an NTRIP password that you use nowhere else, because BNCHMRK sends it over an unencrypted connection.
+3. Confirm your account from the email that NYSNet sends you.
+4. Log in, open the **Shops** tab, and subscribe to **Network Connections & RINEX Products (Recommended)**. The single-site subscription does not include the stream that BNCHMRK uses.
+5. Wait for the confirmation email. NYSNet staff review requests during office hours, Monday through Friday, 8:30 to 4:30, and a review can take several hours.
+6. Enter these settings, either in the app under **NYSNet Settings** or in `local.properties` before you build:
+
+   | Setting | Value |
+   |---|---|
+   | Host | `rtn.dot.ny.gov` |
+   | Port | `8080` |
+   | Mountpoint | `net_msm_vrs` |
+   | Username and password | Your NTRIP login, which is case-sensitive |
+
+7. Take the phone outdoors, with a clear view of the sky, and tap **Connect Live RTK**.
+
+Subscriptions last one year, and NYSNet emails you before yours expires. Check the [NYSNet site](https://cors.dot.ny.gov/SBC/Account/Index) for current terms, since these steps can change. For account help, write to cors@dot.ny.gov.
+
+### Everywhere else
+
+Many state transportation departments run a similar network. Search for your state's name with "real-time network" or "RTN". Look for a stream that:
+
+- uses RTCM 3 with MSM4, MSM5, MSM6 or MSM7 messages for GPS and Galileo
+- includes L5/E5a as well as L1/E1, for the best results
+- sends its base position (message 1005 or 1006) in NAD 83(2011), because BNCHMRK labels its results with that datum
+
+Nobody has tested BNCHMRK with a network other than NYSNet.
+
+**Your location:** network streams need to know roughly where you are, so BNCHMRK sends your position to the correction service every few seconds while you stay connected.
+
 ## Build it
 
-You need Android Studio, a phone that reports raw carrier phase (tested on a Pixel 9 only), and an account with an NTRIP correction service.
+You need Android Studio, a phone that reports raw carrier phase (tested on a Pixel 9 only), and [real-time corrections](#get-real-time-corrections).
 
 1. Clone the repository and open it in Android Studio.
 2. Add your credentials to `local.properties`, which git ignores:
@@ -56,8 +92,8 @@ You need Android Studio, a phone that reports raw carrier phase (tested on a Pix
    nysnet.host=rtn.dot.ny.gov
    nysnet.port=8080
    nysnet.mountpoint=net_msm_vrs
-   nysnet.username=<your-username>
-   nysnet.password=<your-password>
+   nysnet.username=<your-ntrip-username>
+   nysnet.password=<your-ntrip-password>
    ```
 
 3. On the phone, turn on **Developer options > Force full GNSS measurements**.
