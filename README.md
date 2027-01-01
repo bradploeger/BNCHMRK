@@ -4,6 +4,8 @@
 
 *AKA Brad's Navigation Contraption, Held over Monuments, Reasonably Kinematic*
 
+> Teaching a phone to fly on instruments.
+
 BNCHMRK turns a stock Android phone into a survey-style GNSS rover. It reads the raw satellite measurements from a Pixel 9, takes live corrections from a reference network, and computes its own position in pure Kotlin. No external antenna, no extra hardware.
 
 In a city, reflections off buildings cause most of the error. BNCHMRK fights them by making the satellites vote.
