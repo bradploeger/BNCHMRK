@@ -1,0 +1,7 @@
+{"step": "move_back_1", "plannedSeconds": 30, "startedAtNanos": 1565940275600509, "startedAtMs": 1798832266785}
+{"step": "clear_1", "plannedSeconds": 360, "startedAtNanos": 1565970275600509, "startedAtMs": 1798832296919}
+{"step": "move_in", "plannedSeconds": 30, "startedAtNanos": 1566330275600509, "startedAtMs": 1798832656882}
+{"step": "over", "plannedSeconds": 360, "startedAtNanos": 1566360275600509, "startedAtMs": 1798832686811}
+{"step": "move_back_2", "plannedSeconds": 30, "startedAtNanos": 1566720275600509, "startedAtMs": 1798833046899}
+{"step": "clear_2", "plannedSeconds": 360, "startedAtNanos": 1566750275600509, "startedAtMs": 1798833076985}
+{"step": "turns", "startedAtNanos": 1567110398855719, "startedAtMs": 1798833436908}

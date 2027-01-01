@@ -1,0 +1,47 @@
+{
+  "startedAtUtcMs": 1798821100525,
+  "device": "Google Pixel 9",
+  "positionFrame": "NAD 83(2011) epoch 2010.00, ellipsoidal height (EPSG:6319)",
+  "positionPoint": "GNSS antenna. The antenna-to-lens offset is NOT applied.",
+  "clock": "SystemClock.elapsedRealtimeNanos",
+  "sigmaInflation": 3.5,
+  "camera": {
+    "cameraId": "0",
+    "jpegWidth": 4080,
+    "jpegHeight": 3072,
+    "timestampSourceIsElapsedRealtime": true,
+    "sensorOrientationDeg": 90,
+    "fixedHyperfocalFocus": true,
+    "preCorrectionActiveArrayWidth": 4080,
+    "preCorrectionActiveArrayHeight": 3072,
+    "sensorWidthMm": 9.791999816894531,
+    "sensorHeightMm": 7.372799873352051,
+    "approxFocalLengthJpegPx": 2875.0000934974837,
+    "intrinsics_fx_fy_cx_cy_s": [
+      2853.912841796875,
+      2853.912841796875,
+      2036.5833740234375,
+      1536.0853271484375,
+      0
+    ],
+    "distortion_k1_k2_k3_p1_p2": [
+      0.08919528126716614,
+      -0.15385524928569794,
+      0.1109037697315216,
+      0,
+      0
+    ],
+    "lensPoseTranslationM": [
+      0,
+      0,
+      0
+    ],
+    "lensPoseRotationXyzw": [
+      -0.7071067690849304,
+      0.7071067690849304,
+      0,
+      0
+    ]
+  },
+  "solver": "carrier clock aligned, satellite vote on tripods, learned weights while walking"
+}
