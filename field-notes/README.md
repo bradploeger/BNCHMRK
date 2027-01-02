@@ -12,6 +12,7 @@ Every file came from a stock Google Pixel 9. Nothing here is simulated.
 | `2027-01-01-1131-q5` | A second monument | 16 turns of the phone |
 | `2027-01-01-1438-q1` | Monument 26741-2018 | Six minutes back, six over the phone, six back, then 16 turns |
 | `2027-01-01-1528-b348` | NGS mark B 348 (KU1054) | Two one-minute fixes and a pressure comparison |
+| `2027-01-01-2134-q1` | Monument 26741-2018 | Six minutes back, six over the phone, six back, for satellite G20 |
 
 Times are Eastern.
 
@@ -69,4 +70,4 @@ NYSNet, the New York State DOT network, supplied the corrections. It neither run
 
 ## Predictions
 
-`predictions/` holds what I expected before each run, posted before I went out. The first one covers the evening of January 1, 2027.
+`predictions/` holds what I expected before each run, posted before I went out. The first one covers the evening of January 1, 2027. Its result sits at the bottom of the same file, along with a mistake I found afterward.
