@@ -64,6 +64,7 @@ python3 who_fixed.py ../2027-01-01-1438-q1
 - In `2027-01-01-1528-b348`, the app recorded the wrong mark name and an antenna height of 1 m. The true height, from the disk to the top edge of the phone, was 37.5 inches.
 - A kid on a scooter knocked the phone over at 2:57:56 PM on January 1. I stood it back up, and the app repeated that reading.
 - In `2027-01-01-1438-q1`, my fieldbook says X+ points to the corner of a building. I aimed it along the red line instead, at about 52° true.
+- In `2027-01-01-1438-q1`, the app missed my stop at 225° in the second set of turns, when I turned the whole stand, so I continued to 270°. The fifth position in that set is 270°, not 225°. Android's motion sensor had reported only 2° of a 28° turn.
 - I wrote my predictions in a chat with Claude, Anthropic's AI, which also wrote the analysis scripts. No independent party stamped the time.
 
 NYSNet, the New York State DOT network, supplied the corrections. It neither runs nor endorses this project.
